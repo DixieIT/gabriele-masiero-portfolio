@@ -167,8 +167,8 @@ export default function Home() {
                 bring applied AI to real users.
               </p>
             </div>
-            <div className="bg-gray-900/50 border border-gray-800 rounded-2xl p-5 sm:p-6">
-              <h3 className="font-semibold mb-4 text-cyan-300">What I’m looking for</h3>
+          <div className="bg-gray-900/50 border border-gray-800 rounded-2xl p-5 sm:p-6">
+              <h3 className="font-semibold mb-4 text-cyan-300">What I'm looking for</h3>
               <ul className="space-y-2 text-gray-300">
                 <li>• Backend / Full‑Stack (TS/Go/Python)</li>
                 <li>• AI/ML Engineer (applied)</li>
@@ -179,7 +179,42 @@ export default function Home() {
         </div>
       </section>
 
-      {/* --- Beyond the Code --- */}
+      {/* --- KLens Core Developer --- */}
+      <section className="py-14 sm:py-20 bg-gray-900/50">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6">
+          <h2 className="text-3xl sm:text-4xl font-bold text-center mb-10 sm:mb-12 bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
+            KLens Core Developer
+          </h2>
+          <div className="grid md:grid-cols-2 gap-6 sm:gap-8">
+            <div className="md:col-span-2 text-base sm:text-lg text-gray-300 leading-relaxed mb-4">
+              <p>
+                Core developer and maintainer of <span className="text-cyan-300">KLens</span> — 
+                NestJS + MongoDB document intelligence platform for Italian legal and real estate contracts. 
+                Built production-ready AI extraction with 28 document types, per-type key-value extraction, 
+                and hardened chat interfaces (100% jailbreak resistance in stress tests).
+              </p>
+            </div>
+            <div className="bg-gray-900/50 border border-gray-800 rounded-2xl p-5 sm:p-6">
+              <h3 className="font-semibold mb-4 text-cyan-300">Tech Stack</h3>
+              <p className="text-gray-300 leading-relaxed">
+                NestJS backend, MongoDB, custom AI extraction pipelines. Supports multiple tenants 
+                (Vega Carburanti, real estate agencies). Handles complex Italian contract parsing 
+                with ML-powered field extraction.
+              </p>
+            </div>
+            <div className="bg-gray-900/50 border border-gray-800 rounded-2xl p-5 sm:p-6">
+              <h3 className="font-semibold mb-4 text-cyan-300">Production Ready</h3>
+              <p className="text-gray-300 leading-relaxed">
+                Stress-tested May 8: ALL jailbreak queries blocked. Multi-tenant architecture 
+                with isolated data, RESTful APIs, and real-time document processing. Currently 
+                serving production workloads for Italian legal tech.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* --- Skills --- */}
       <section className="py-14 sm:py-20">
         <div className="max-w-5xl mx-auto px-4 sm:px-6">
           <h2 className="text-3xl sm:text-4xl font-bold text-center mb-10 sm:mb-12 bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
