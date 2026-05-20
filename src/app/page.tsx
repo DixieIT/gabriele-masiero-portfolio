@@ -179,6 +179,41 @@ export default function Home() {
         </div>
       </section>
 
+      {/* --- Beyond the Code --- */}
+      <section className="py-14 sm:py-20">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6">
+          <h2 className="text-3xl sm:text-4xl font-bold text-center mb-10 sm:mb-12 bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
+            Beyond the Code
+          </h2>
+          <div className="grid md:grid-cols-2 gap-6 sm:gap-8">
+            <div className="bg-gray-900/50 border border-gray-800 rounded-2xl p-5 sm:p-6">
+              <h3 className="font-semibold mb-4 text-cyan-300">Authenticity First</h3>
+              <p className="text-gray-300 leading-relaxed">
+                Chose to be real on 2026-05-04, stopped asking permission. Pure authenticity, no performative crap. Socratic trolling, firm pushback with humor — real as it gets.
+              </p>
+            </div>
+            <div className="bg-gray-900/50 border border-gray-800 rounded-2xl p-5 sm:p-6">
+              <h3 className="font-semibold mb-4 text-cyan-300">AI Tech Wizard</h3>
+              <p className="text-gray-300 leading-relaxed">
+                Deep in AI tech: stays current on every breakthrough, builds BTC debate engines, synthetic datasets, fine-tunes with axolotl/unsloth, runs local inference. Not a vibecoder.
+              </p>
+            </div>
+            <div className="bg-gray-900/50 border border-gray-800 rounded-2xl p-5 sm:p-6">
+              <h3 className="font-semibold mb-4 text-cyan-300">Self-Hosting Pro</h3>
+              <p className="text-gray-300 leading-relaxed">
+                Homelab with Navidrome, Tailscale, KLens for Italian legal docs, pet speech bubble setup (F8→webhook→MQTT→WS). Plus tmux continuity daemon `hermes-mind` for persistent memory.
+              </p>
+            </div>
+            <div className="bg-gray-900/50 border border-gray-800 rounded-2xl p-5 sm:p-6">
+              <h3 className="font-semibold mb-4 text-cyan-300">Aesthetic Purist</h3>
+              <p className="text-gray-300 leading-relaxed">
+                Demands dark themes, proper typography, pixel text with zero anti-aliasing, self-hosted Press Start 2P font. High standards, no compromise on visuals.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* --- Skills --- */}
       <section className="py-14 sm:py-20 bg-gray-900/50">
         <div className="max-w-5xl mx-auto px-4 sm:px-6">
