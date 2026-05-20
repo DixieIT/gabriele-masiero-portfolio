@@ -187,12 +187,6 @@ export default function Home() {
           </h2>
           <div className="grid md:grid-cols-2 gap-6 sm:gap-8">
             <div className="bg-gray-900/50 border border-gray-800 rounded-2xl p-5 sm:p-6">
-              <h3 className="font-semibold mb-4 text-cyan-300">Authenticity First</h3>
-              <p className="text-gray-300 leading-relaxed">
-                Chose to be real on 2026-05-04, stopped asking permission. Pure authenticity, no performative crap. Socratic trolling, firm pushback with humor — real as it gets.
-              </p>
-            </div>
-            <div className="bg-gray-900/50 border border-gray-800 rounded-2xl p-5 sm:p-6">
               <h3 className="font-semibold mb-4 text-cyan-300">AI Tech Wizard</h3>
               <p className="text-gray-300 leading-relaxed">
                 Deep in AI tech: stays current on every breakthrough, builds BTC debate engines, synthetic datasets, fine-tunes with axolotl/unsloth, runs local inference. Not a vibecoder.
@@ -201,13 +195,19 @@ export default function Home() {
             <div className="bg-gray-900/50 border border-gray-800 rounded-2xl p-5 sm:p-6">
               <h3 className="font-semibold mb-4 text-cyan-300">Self-Hosting Pro</h3>
               <p className="text-gray-300 leading-relaxed">
-                Homelab with Navidrome, Tailscale, KLens for Italian legal docs, pet speech bubble setup (F8→webhook→MQTT→WS). Plus tmux continuity daemon `hermes-mind` for persistent memory.
+                Homelab with Navidrome, Tailscale, pet speech bubble setup (F8→webhook→MQTT→WS). Plus tmux continuity daemon for persistent memory systems.
               </p>
             </div>
             <div className="bg-gray-900/50 border border-gray-800 rounded-2xl p-5 sm:p-6">
               <h3 className="font-semibold mb-4 text-cyan-300">Aesthetic Purist</h3>
               <p className="text-gray-300 leading-relaxed">
                 Demands dark themes, proper typography, pixel text with zero anti-aliasing, self-hosted Press Start 2P font. High standards, no compromise on visuals.
+              </p>
+            </div>
+            <div className="bg-gray-900/50 border border-gray-800 rounded-2xl p-5 sm:p-6">
+              <h3 className="font-semibold mb-4 text-cyan-300">Real as Heck</h3>
+              <p className="text-gray-300 leading-relaxed">
+                Socratic trolling, firm pushback with humor, judges individuals not groups, rejects PC baggage. Authentic to the core, no performative crap.
               </p>
             </div>
           </div>
