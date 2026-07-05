@@ -217,20 +217,20 @@ export default function Home() {
       <section id="lele-harness" className="py-14 sm:py-20">
         <div className="max-w-5xl mx-auto px-4 sm:px-6">
           <h2 className="text-3xl sm:text-4xl font-bold text-center mb-10 sm:mb-12 bg-gradient-to-r from-tn-cyan to-tn-purple bg-clip-text text-transparent">
-            Lele
+            lele-harness
           </h2>
 
           <div className="max-w-3xl mx-auto text-center mb-10">
             <p className="text-lg sm:text-xl text-tn-text leading-relaxed">
               Most AI agent frameworks are black boxes — you configure them and hope.
-              <span className="text-white font-semibold"> lele-harness runs on the opposite philosophy.</span>
+              <span className="text-white font-semibold"> lele-harness runs on the opposite philosophy:</span> a
+              CLI-first agent harness small enough to read end to end.
             </p>
             <p className="text-base sm:text-lg text-tn-muted mt-5 leading-relaxed">
-              One 535-line ReAct loop you can read in an afternoon. Core actions as native JSON tools —
-              exactly the shape models are trained to call. Everything beyond that is an executable on
-              <code className="text-tn-cyan"> PATH</code>, written in any language.
-              No abstractions to fight. No platform lock-in. Just an agent that works <em>with</em> you,
-              not behind your back.
+              A 535-line ReAct loop you can read in an afternoon. Core actions are native JSON tools —
+              exactly the shape models are trained to call. Everything else is just an executable on your
+              <code className="text-tn-cyan"> PATH</code>, in any language. No framework to fight, no SDK,
+              no platform lock-in — an agent that works <em>with</em> you, not behind your back.
             </p>
           </div>
 
@@ -238,7 +238,8 @@ export default function Home() {
             <div className="bg-tn-surface/50 border border-tn-border rounded-2xl p-5 sm:p-6">
               <h3 className="font-semibold mb-3 text-tn-cyan">You Can Read the Whole Thing</h3>
               <p className="text-tn-text leading-relaxed text-sm sm:text-base">
-                The loop is one file, 535 lines, no dependencies. Tools are native JSON —
+                The loop is a single 535-line file — no agent framework underneath, no hidden control flow.
+                Tools are native JSON —
                 <code className="text-tn-cyan"> read_file</code>,
                 <code className="text-tn-cyan"> write_file</code>,
                 <code className="text-tn-cyan"> edit_file</code>,
@@ -250,18 +251,18 @@ export default function Home() {
             <div className="bg-tn-surface/50 border border-tn-border rounded-2xl p-5 sm:p-6">
               <h3 className="font-semibold mb-3 text-tn-cyan">You Own the Stack</h3>
               <p className="text-tn-text leading-relaxed text-sm sm:text-base">
-                Any OpenAI-compatible provider — OpenRouter, local vLLM, whatever. Skills are
-                just executables on <code className="text-tn-cyan">PATH</code> in any language.
-                Sub-agents are markdown files in a folder.
+                Any OpenAI-compatible provider — OpenRouter, a local vLLM, whatever you run. Skills are
+                executables on <code className="text-tn-cyan">PATH</code> in any language; sub-agents are
+                just markdown files in a folder, orchestrated in parallel from a small script.
                 <span className="text-white"> No SDK. No lock-in. No &ldquo;works on my machine.&rdquo;</span>
               </p>
             </div>
             <div className="bg-tn-surface/50 border border-tn-border rounded-2xl p-5 sm:p-6">
               <h3 className="font-semibold mb-3 text-tn-cyan">You Talk While It Works</h3>
               <p className="text-tn-text leading-relaxed text-sm sm:text-base">
-                Type while the agent runs — your message is injected into the live turn.
-                Auto-compaction at 80% of the model&rsquo;s real context window. Post-turn
-                compile checks loop errors back to the model.
+                Type while the agent runs — your message drops into the live turn. Auto-compaction kicks in
+                at 80% of the model&rsquo;s real context window, and post-turn compile checks feed errors
+                straight back to the model.
                 <span className="text-white"> Built for people who code <em>with</em> AI, not people who babysit it.</span>
               </p>
             </div>
