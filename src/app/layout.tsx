@@ -61,7 +61,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className="scroll-smooth">
-      <body className={`${inter.className} bg-black text-white antialiased`}>
+      <body className={`${inter.className} bg-tn-bg text-tn-text antialiased`}>
         <Script
           id="leadinfo-tracker"
           strategy="afterInteractive"

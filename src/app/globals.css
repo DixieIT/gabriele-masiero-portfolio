@@ -8,6 +8,17 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-tn-bg: #1a1b26;
+  --color-tn-surface: #24283b;
+  --color-tn-surface-alt: #1f2335;
+  --color-tn-text: #c0caf5;
+  --color-tn-muted: #565f89;
+  --color-tn-subtle: #3b4261;
+  --color-tn-cyan: #7dcfff;
+  --color-tn-blue: #7aa2f7;
+  --color-tn-purple: #bb9af7;
+  --color-tn-border: #33467c;
+  --color-tn-border-light: #3b4261;
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
